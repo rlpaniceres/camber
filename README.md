@@ -1,8 +1,11 @@
-# CAMBER — Operativo conquista
-Juego de parodia, no es una aplicación de citas real. Los perfiles son ficticios y adultos. El personaje lo configura quien juega.
+# CAMBER 2.0 · Operativo conquista
+Juego de ficción y parodia para navegador. 100 perfiles adultos ficticios, fotos generadas con IA y cinco grupos de dificultad (5%, 15%, 35%, 65%, 90% base). Los estilos visuales son parte de una mecánica de juego y no valoraciones de las personas.
 
-## Ejecutar
-Abrir index.html en un navegador, o publicar el contenido de esta carpeta como sitio estático con GitHub Pages (rama main, carpeta raíz). No requiere servidor, dependencias ni cuentas. El avance se guarda localmente.
+## Modos
+- Operativo pareja: fecha exitosa y conexión >=80.
+- Buitre Supremo: 30 días virtuales; cuatro acciones por día.
+- Misión imposible: cita exitosa con candidata premium y conexión >=75.
 
-## Probabilidades
-En el encare normal, perfiles de estilo glamuroso: 10% de match; perfiles de estilo cotidiano: 90%. Con Super Buitreo (3 usos por ronda): 30% y 98%, respectivamente. Estos son parámetros humorísticos de un juego de azar, no valoraciones reales de las personas.
+Los accesorios equipados (hasta tres), habilidades entrenables y poderes alteran las probabilidades. Ganá CamberCoins jugando; no tienen valor real ni se pueden comprar. El catálogo presenta los 100 perfiles; los últimos cinco se desbloquean mediante Buitreseñal o al llegar al día tres. Conversaciones y citas tienen opciones y consecuencias. Las estadísticas y la partida se guardan localmente en el dispositivo, de manera separada de la versión 1.0.
+
+Sitio estático sin servidor, dependencias, cuentas ni recopilación de datos.
