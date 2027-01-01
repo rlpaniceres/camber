@@ -1,11 +1,9 @@
-# CAMBER 2.0 · Operativo conquista
-Juego de ficción y parodia para navegador. 100 perfiles adultos ficticios, fotos generadas con IA y cinco grupos de dificultad (5%, 15%, 35%, 65%, 90% base). Los estilos visuales son parte de una mecánica de juego y no valoraciones de las personas.
-
-## Modos
-- Operativo pareja: fecha exitosa y conexión >=80.
-- Buitre Supremo: 30 días virtuales; cuatro acciones por día.
-- Misión imposible: cita exitosa con candidata premium y conexión >=75.
-
-Los accesorios equipados (hasta tres), habilidades entrenables y poderes alteran las probabilidades. Ganá CamberCoins jugando; no tienen valor real ni se pueden comprar. El catálogo presenta los 100 perfiles; los últimos cinco se desbloquean mediante Buitreseñal o al llegar al día tres. Conversaciones y citas tienen opciones y consecuencias. Las estadísticas y la partida se guardan localmente en el dispositivo, de manera separada de la versión 1.0.
-
-Sitio estático sin servidor, dependencias, cuentas ni recopilación de datos.
+# CAMBER 3.0
+Juego ficticio de parodia, con 100 candidatas adultas generadas con IA, tres modos, inventario, habilidades y encuentros animados. 
+## Novedades
+- Registro abierto con usuario y contraseña propios; progreso en servidor autenticado, rankings públicos de puntos, matches, citas y conquistas premium.
+- Cuestionario de 10 preguntas; seis clases, selección manual o automática, distintas habilidades iniciales, afinidades y poderes.
+- Seis escenarios isométricos originales en Canvas. La escena se activa después del match y reaparece durante la cita interactiva.
+- Calidad de conquista según probabilidad efectiva del match: ≤10% legendaria (+100), ≤25% épica (+70), ≤45% difícil (+45), ≤70% notable (+25), demás accesible (+10). La recompensa se suma al cerrar una cita con éxito.
+- Las cuentas y el progreso se guardan en el servicio de CAMBER. El progreso de v2, que era local, no se migra automáticamente. Los rankings sirven para diversión informal: los resultados derivan de partidas ejecutadas en el navegador.
+- Solo se publica el usuario y estadísticas de juego; no se publican contraseñas ni información privada del perfil.
